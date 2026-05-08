@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Habit Tracker</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-left">
+    <h1>Daily <em>Rituals</em></h1>
+    <p class="tagline">Your habit journal</p>
+  </div>
+  <div class="date-chip" id="date-chip"></div>
+</header>
+
+<div class="stats-bar" id="stats-bar">
+  <div class="stat-card">
+    <div class="stat-label">Habits</div>
+    <div class="stat-value" id="stat-total">0</div>
+  </div>
+  <div class="stat-card accent-stat">
+    <div class="stat-label">Done today</div>
+    <div class="stat-value" id="stat-done">0</div>
+  </div>
+  <div class="stat-card green-stat">
+    <div class="stat-label">Best streak</div>
+    <div class="stat-value" id="stat-streak">0d</div>
+  </div>
+</div>
+
+<div class="add-form">
+  <input type="text" id="habit-input" placeholder="E.g. Morning run, Read 20 pages, Drink 8 glasses…" maxlength="60" autocomplete="off" />
+  <button class="add-btn" id="add-btn">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+    Add
+  </button>
+</div>
+
+<div class="section-head" id="section-head" style="display:none">
+  <span>Today</span><hr>
+</div>
+
+<div class="habits-container" id="habits-container"></div>
+
+<script src="./script.js"></script>
+</body>
+</html>
